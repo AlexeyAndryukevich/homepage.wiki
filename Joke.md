@@ -1,0 +1,1 @@
+![Если ничто другое не помогает, прочтите, наконец, инструкцию!))](http://itd3.mycdn.me/image?id=854861455858&t=20&plc=WEB&tkn=*JqtnFDAuhFD-ESetVNTC-m2OtSc)
