@@ -1,3 +1,3 @@
 Welcome to the homepage wiki!
 
-This page is under construction, but then i'll finish it - it'll be amazing:fire:
+In general, I made this repository to take courses 🎓 at the academy and gain good experience 🚀, to pump my skills 💪 !
